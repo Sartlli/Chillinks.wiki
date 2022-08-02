@@ -1,1 +1,1 @@
-Welcome to the Chillinks wiki!
+https://github.com/Sartlli/Chillinks.wiki.git
